@@ -1,0 +1,139 @@
+.section {
+  background: var(--color-void);
+}
+
+.header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 4rem;
+}
+
+.h2 { color: var(--color-text-primary); }
+.em {
+  font-style: italic;
+  color: var(--color-gold-light);
+  font-weight: 300;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  transition: border-color var(--transition-base), transform var(--transition-base);
+}
+
+.card:hover {
+  border-color: var(--color-border-gold);
+  transform: translateY(-3px);
+}
+
+/* Stagger heights for masonry feel */
+.card:nth-child(2), .card:nth-child(5) {
+  margin-top: 2rem;
+}
+
+.stars {
+  color: var(--color-gold);
+  font-size: 0.875rem;
+  letter-spacing: 0.1em;
+}
+
+.text {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  flex: 1;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--color-gold-pale);
+  border: 1px solid var(--color-border-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.125rem;
+  color: var(--color-gold);
+  font-weight: 400;
+  flex-shrink: 0;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.detail {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.detail em {
+  font-style: italic;
+  color: var(--color-gold);
+}
+
+.cta {
+  text-align: center;
+  margin-top: 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.ctaText {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.375rem;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card:nth-child(2), .card:nth-child(5) {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
